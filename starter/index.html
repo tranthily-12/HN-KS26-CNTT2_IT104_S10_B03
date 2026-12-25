@@ -21,11 +21,11 @@
         </ul>
       </nav>
       <div class="shop-tools">
+        <!-- Dùng phương thức GET vì dữ liệu tìm kiếm không nhạy cảm, giúp hiển thị từ khóa trực tiếp trên thanh địa chỉ (URL) để người dùng dễ dàng sao chép, chia sẻ hoặc đánh dấu trang kết quả. -->
         <form action="/tim-kiem" method="get" class="search-form">
           <label for="tu-khoa">Tìm</label>
           <input type="text" id="tu-khoa" name="tu_khoa" required placeholder="Ô gấp, áo mưa"> 
           <button type="submit">Tìm</button>
-          <!-- Dùng phương thức GET vì dữ liệu tìm kiếm không nhạy cảm, giúp hiển thị từ khóa trực tiếp trên thanh địa chỉ (URL) để người dùng dễ dàng sao chép, chia sẻ hoặc đánh dấu trang kết quả. -->
         </form>
         <a class="cart-link" href="https://example.com/gio-hang">Giỏ hàng (2)</a>
       </div>
